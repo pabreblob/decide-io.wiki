@@ -1,5 +1,5 @@
 Las incidencias pueden y deben ser etiquetadas tanto por los miembros del equipo de desarrollo como por terceros. Según si la persona que está etiquetando la incidencia pertenece a una de estas dos categorías, se deberán usar una serie de etiquetas. Las etiquetas de una misma categoría estarán agrupadas por colores.
-Las plantillas usadas para realizar peticiones de cambio y reportar bugs se encuentran aquí[aquí](https://github.com/pabreblob/decide-io/tree/master/.github/ISSUE_TEMPLATE)
+Las plantillas usadas para realizar peticiones de cambio y reportar bugs se encuentran [aquí](https://github.com/pabreblob/decide-io/tree/master/.github/ISSUE_TEMPLATE)
 
 # Etiquetas usadas por miembros del equipo de desarrollo y terceros
 
