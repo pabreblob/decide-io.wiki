@@ -1,5 +1,7 @@
 Las incidencias pueden y deben ser etiquetadas tanto por los miembros del equipo de desarrollo como por terceros. Según si la persona que está etiquetando la incidencia pertenece a una de estas dos categorías, se deberán usar una serie de etiquetas. Las etiquetas de una misma categoría estarán agrupadas por colores.
 Las plantillas usadas para realizar peticiones de cambio y reportar bugs se encuentran [aquí](https://github.com/pabreblob/decide-io/tree/master/.github/ISSUE_TEMPLATE)
+Cada miembro del equipo decidirá qué incidencias se asignará. En el momento en el que una persona se asigne una incidencia, será el responsable tanto de trabajar en ella como de actualizar sus etiquetas conforme sea necesario.
+Cuando se determine que se deba cerrar esa incidencia, será el miembro asignado quien se encargará de cerrarla
 
 # Etiquetas usadas por miembros del equipo de desarrollo y terceros
 
