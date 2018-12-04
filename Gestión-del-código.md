@@ -5,10 +5,11 @@ El repositorio estará estructurado de la siguiente forma:
 
 A la hora de realizar un commit, el mensaje de commit seguirá el siguiente formato:
 
-Subject: Nombre de la issue por la cual se ha realizado el commit. Si no hay ninguna issue relacionada, se describirá brevemente la razón del commit.
-Body:[Fecha del commit]
-     [Descripción de la funcionalidad añadida]
-     Issue status: [New/In development/ Testing/Closed]
+Subject: Nombre de la issue por la cual se ha realizado el commit. Si no hay ninguna issue relacionada, se describirá brevemente la razón del commit.<br/>
+Body:[Fecha del commit]<br/>
+     [Descripción de la funcionalidad añadida]<br/>
+     Issue status: [New/In development/ Testing/Closed]<br/>
+
 Todo el mensaje de commit se escribirá en inglés.
 
 Se usará Travis para dar soporte a la integración continua. En cada commit a la rama de desarrollo o a la master, se lanzarán los tests de la aplicación mediante un job de Travis para asegurar la calidad del código subido.
