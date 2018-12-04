@@ -10,4 +10,5 @@ Body:[Fecha del commit]
      [Descripción de la funcionalidad añadida]
      Issue status: [New/In development/ Testing/Closed]
 Todo el mensaje de commit se escribirá en inglés.
+
 Se usará Travis para dar soporte a la integración continua. En cada commit a la rama de desarrollo o a la master, se lanzarán los tests de la aplicación mediante un job de Travis para asegurar la calidad del código subido.
