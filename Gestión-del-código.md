@@ -5,7 +5,7 @@ El repositorio estará estructurado de la siguiente forma:
 
 A la hora de realizar un commit, el mensaje de commit seguirá el siguiente formato:
 
-Subject: Nombre de la issue por la cual se ha realizado el commit. Si no hay ninguna issue relacionada, se describirá brevemente la razón del commit.<br/>
+Subject: [Descripción del commit][Issue #numero de la isue]. Si no hay ninguna issue relacionada, se describirá brevemente la razón del commit.<br/>
 Body:[Fecha del commit]<br/>
      [Descripción de la funcionalidad añadida]<br/>
      Issue status: [New/In development/ Testing/Closed]<br/>
