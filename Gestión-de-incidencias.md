@@ -10,6 +10,7 @@ Estas etiquetas se usarán siempre al crear una incidencia para solicitar un nue
 * Nueva funcionalidad: Se sugiere la adición de una nueva funcionalidad.
 * Mejora: Se solicita una mejora de una funcionalidad ya existente.
 * Bug: Se informa de un mal funcionamiento del sistema
+* Documentación: Se solicita la creación o ampliación de documentación relativa al sistema.
 
 ### Etiquetas de feedback: Color morado.
 Estas etiquetas se utilizan para crear una incidencia cuyo objetivo es el de solicitar u ofrecer algún tipo de feedback:
