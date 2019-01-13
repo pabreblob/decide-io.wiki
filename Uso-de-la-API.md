@@ -78,4 +78,4 @@ Las opciones a devolver deberán pasar un filtro respecto a la edad de los prese
             ]
         }
 
-La respuesta ofrecida, al igual que las anteriores, solo añadira un atributo postprocesado. En este caso, el atributo indicará la minima edad que se ha establecido en el posprocesado, para así poder diferenciar el requisito de edad establecido.
+La respuesta ofrecida, al igual que las anteriores, solo añadira un atributo postprocesado. En este caso, el atributo indicará la minima edad que se ha establecido en el posprocesado, para así poder diferenciar el requisito de edad establecido. En este caso, las opciones serán ordenadas por la edad, siendo la primera la de menor edad.
